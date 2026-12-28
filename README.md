@@ -1,31 +1,77 @@
-<h1 align="center">Hi 👋, I'm Ahmed Mohamed</h1>
-<h3 align="center">A MernStack developer from Egypt</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=albashengineerahmed&label=Profile%20views&color=0e75b6&style=flat" alt="albashengineerahmed" /> </p>
+# Hi there, I'm Ahmed Mohamed Abd El Hamid 👋
 
-<p align="left"> <a href="https://twitter.com/ahmedmo32618361" target="blank"><img src="https://img.shields.io/twitter/follow/ahmedmo32618361?logo=twitter&style=for-the-badge" alt="ahmedmo32618361" /></a> </p>
+### **Full Stack Developer (`MERN` / `Next.js 16` & `NestJS`)**
 
-- 🌱 I’m currently learning **Web Development Advanced**
+*Architecting scalable, multi-tenant web platforms, real-time Socket.IO systems, Stripe commerce engines, and Google Gemini AI workflows from Cairo, Egypt.*
 
-- 👨‍💻 All of my projects are available at [https://albashengineerahmed.github.io/Portfolio/](https://albashengineerahmed.github.io/Portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--v2-00d372?style=for-the-badge&logo=vercel&logoColor=black)](https://portfolio-v2-mocha-three.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmedmohamedabdelhamidali)
+[![Email](https://img.shields.io/badge/Email-albashengineerahmed%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:albashengineerahmed@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B20_1009480722-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201009480722)
 
-- 💬 Ask me about **HTML• CSS• JavaScript• Jequery• Bootstrap• ReactJs• NodeJs, MySQL• MongoDB**
+</div>
 
-- 📫 How to reach me **albashengineerahmed@gmail.com**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/ahmedmo32618361" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ahmedmo32618361" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/linkedin.com/in/ahmed-mohamed-1a5a09255" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/ahmed-mohamed-1a5a09255" height="30" width="40" /></a>
-<a href="https://fb.com/ahmedmohamed72261" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ahmedmohamed72261" height="30" width="40" /></a>
-<a href="https://discord.gg/1035886543799328818" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="1035886543799328818" height="30" width="40" /></a>
-</p>
+## About Me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://gulpjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gulp/gulp-plain.svg" alt="gulp" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://gohugo.io/" target="_blank" rel="noreferrer"> <img src="https://api.iconify.design/logos-hugo.svg" alt="hugo" width="40" height="40"/> </a> <a href="https://jasmine.github.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jasmine/jasmine-icon.svg" alt="jasmine" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+- 🔭 **Currently:** Building enterprise ERP & AI-driven modules at **Bites ERP Platform** (`06/2025 – 12/2026`) across Sales, Accounting, HRM, Projects, Warehouse, Purchase, and Document Management using **Next.js, React, TypeScript, Material UI & Tailwind CSS**.
+- 💼 **Background:** Over **3+ years** shipping **25+ web applications** including multi-tenant SaaS platforms, e-commerce engines with **Stripe**, real-time **Socket.IO** apps, and **Google Gemini AI / RAG** assistants.
+- 🎓 **Education:** B.Sc. in Computer Science & Artificial Intelligence — **GPA 3.4 (Honors)** · *Diagnosis Lab Disease Detection AI Project*.
+- 📜 **Credentials:** **Full Stack Web Development (Node.js & MERN Stack)** (`Route IT Training Center`), **Front-End Developer Professional Certificate** (`IBM`), **Front-End Developer Professional Certificate** (`Meta`).
+- ⚡ **Engineering Focus:** Clean Layered & Generic Repository Architectures, strict **TypeScript**, **RBAC / JWT / OAuth2 / Argon2** security, bilingual **Arabic RTL / English LTR** UIs (`next-intl`), and automated testing (`Jest`, `Supertest`, `Vitest`).
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=albashengineerahmed&show_icons=true&locale=en&layout=compact" alt="albashengineerahmed" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=albashengineerahmed&show_icons=true&locale=en" alt="albashengineerahmed" /></p>
+## Featured Full Stack Production Systems
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=albashengineerahmed&" alt="albashengineerahmed" /></p>
+> Every flagship web app below has **pre-filled / one-click demo accounts** on its `/login` screen so you can test every role live immediately.
+
+| Platform | Architecture & Tech Stack | Live Links & Repos |
+| :--- | :--- | :--- |
+| **1. Pharmez**<br>*Multi-Pharmacy Marketplace & Gemini AI Platform* | `Next.js 16` `React 19` `TypeScript` `NestJS 12` `MongoDB` `Socket.IO` `Gemini AI` `RAG` `Voice AI` `Argon2` `next-intl` | [Live App](https://pharmez-frontend.vercel.app/) · [Swagger API](https://pharmez-backend.vercel.app/api/v1/docs) · [Frontend](https://github.com/AlbashengineerAhmed/pharmez-frontend) · [Backend](https://github.com/AlbashengineerAhmed/pharmez-backend) |
+| **2. DW4Computer**<br>*Bilingual E-Commerce Platform & Admin Portal* | `Next.js 16` `React 19` `Tailwind v4` `TanStack Query` `Zustand` `NestJS 10` `MongoDB` `Stripe` `Cloudinary` `Redis` | [Live App (EN)](https://ecommerce-frontend-chi-gold.vercel.app/en) · [Live API](https://ecommerce-backend-one-iota.vercel.app/product/popular?limit=4) · [Frontend](https://github.com/AlbashengineerAhmed/ecommerce-frontend) · [Backend](https://github.com/AlbashengineerAhmed/ecommerce-backend) |
+| **3. SocialApp**<br>*Real-Time Social Networking & Stories Platform* | `React 19` `TypeScript` `Vite` `Tailwind v4` `Zustand` `Node.js` `Express` `MongoDB TTL` `Socket.IO` `OAuth 2.0` | [Live App](https://social-frontend-eta-ruddy.vercel.app/) · [Live API](https://social-backend-eta-indol.vercel.app/) · [Frontend](https://github.com/AlbashengineerAhmed/social-frontend) · [Backend](https://github.com/AlbashengineerAhmed/social-backend) |
+| **4. Medicare**<br>*Healthcare Appointment & Doctor Verification* | `React` `Tailwind CSS` `Context API` `Node.js` `Express` `MongoDB` `JWT` `Bcrypt` `Cloudinary` | [Live App](https://medicare-frontend-azure.vercel.app/) · [Live API](https://medicare-backend-phi.vercel.app/api/v1/doctors) · [Frontend](https://github.com/AlbashengineerAhmed/Medicare-frontend) · [Backend](https://github.com/AlbashengineerAhmed/Medicare-backend) |
+| **5. Rentora**<br>*Modern Real Estate Solutions Platform* | `Next.js` `Tailwind CSS` `AOS Animations` `SEO Optimization` | [Live App](https://rentora-nine.vercel.app/) · [GitHub Repo](https://github.com/AlbashengineerAhmed/Rentora-real-estate-website) |
+| **6. E-Commerce Redux**<br>*Storefront & RBAC Admin Dashboard* | `React` `Redux` `React Router` `Bootstrap` `Axios` | [Live App](https://e-commerce-redux-chi.vercel.app/) · [GitHub Repo](https://github.com/AlbashengineerAhmed/eCommerce-Redux) |
+
+---
+
+## Tech Stack & Engineering Arsenal
+
+<div align="center">
+
+[![Tech Stack](https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,mui,redux,vite,nodejs,express,nestjs,mongodb,mysql,supabase,redis,jest,vitest,git,github,postman,figma,vercel&perline=11)](https://skillicons.dev)
+
+</div>
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Frontend** | TypeScript, JavaScript (ES6+), React 19, Next.js 16 (App Router, SSR/SSG), Tailwind CSS v4, Material UI, Shadcn/Radix UI, Framer Motion, `next-intl` (RTL/LTR) |
+| **State & Data** | Redux Toolkit, Zustand, TanStack Query, Context API, React Hook Form, Zod, Axios, Recharts |
+| **Backend & Real-Time** | Node.js, Express.js, NestJS, RESTful APIs, Socket.IO (WebSockets), Strapi v5 Headless CMS, Swagger / OpenAPI |
+| **Databases & Caching** | MongoDB, Mongoose (Aggregation, TTL Indexes, Transactions), MySQL, SQLite, Supabase, Redis / Cache Manager |
+| **Auth, Payments & Cloud** | JWT (Access/Refresh), Google OAuth 2.0, RBAC, Argon2, Bcrypt, Helmet, Joi, Stripe (Checkout, Webhooks, Refunds), Cloudinary, Multer, Nodemailer |
+| **AI & Testing** | Google Gemini AI (`@google/genai`, Function Calling, RAG, Multimodal/Voice), Ollama, Jest, Supertest, Vitest, React Testing Library |
+
+---
+
+## Quick Demo Access Across Deployed Apps
+
+| Project | Role(s) | Credentials |
+| :--- | :--- | :--- |
+| **Pharmez** | Customer, Pharmacy Owner, Pharmacist, Admin, Delivery, Support | `customer@pharmez.eg` · `pharmacy@pharmez.eg` · `admin@pharmez.eg` / `PharmezPass123!` *(one-click buttons on `/login`)* |
+| **DW4Computer** | Customer, Store Admin | `customer@techstore.com` / `User@123456` · `admin@techstore.com` / `Admin@123456` |
+| **SocialApp** | Feed & SuperAdmin | `admin@social.com` / `Admin@123456` |
+| **Medicare** | Patient, Doctor, Admin | `patient@medicare.demo` · `doctor@medicare.demo` · `admin@medicare.demo` / `Demo@123456` |
+
+---
+
+<div align="center">
+
+**Explore full case studies & downloadable CVs at [portfolio-v2-mocha-three.vercel.app](https://portfolio-v2-mocha-three.vercel.app/)**
+
+</div>
